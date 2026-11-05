@@ -20,7 +20,7 @@ class allRollParameters(pd.DataFrame):
 
         try:
             roll_data.index = roll_data.Instrument
-            roll_data.drop(labels="Instrument", axis=1, inplace=True)
+            roll_data = roll_data.drop(labels="Instrument", axis=1)
 
         except BaseException:
             raise Exception("Badly configured file %s" % (filename))
