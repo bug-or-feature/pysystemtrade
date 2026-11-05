@@ -76,6 +76,6 @@ class optimiseWeightsOverTime(object):
 
         weight_index = fit_dates.list_of_starting_periods()
         weights = pd.DataFrame(weight_list, index=weight_index)
-        weights.sort_index(ascending=True, inplace=True)
+        weights = weights.sort_index(ascending=True)
 
         return weights
