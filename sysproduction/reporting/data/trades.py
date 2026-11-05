@@ -136,7 +136,7 @@ def raw_slippage_row(order_row):
                     total_trading,
                 ],
                 index=NEW_ORDER_ROW_INDEX_COLS,
-            )
+            ),
         ]
     )
 
@@ -250,7 +250,7 @@ def cash_slippage_row(slippage_row, data):
                     "versus_parent_limit_cash",
                     "total_trading_cash",
                 ],
-            )
+            ),
         ]
     )
 
@@ -335,7 +335,7 @@ def vol_slippage_row(slippage_row, data):
                     "versus_parent_limit_vol",
                     "total_trading_vol",
                 ],
-            )
+            ),
         ]
     )
 
@@ -416,7 +416,7 @@ def delay_row(order_row):
             pd.Series(
                 [submit_minus_generated, filled_minus_submit],
                 index=["submit_minus_generated", "filled_minus_submit"],
-            )
+            ),
         ]
     )
 
