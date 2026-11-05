@@ -200,7 +200,7 @@ def how_many_times_a_year_is_pd_frequency(frequency: str) -> float:
 
 
 def interpolate_data_during_day(
-    data_series: pd.Series, resample_freq="600S"
+    data_series: pd.Series, resample_freq="600s"
 ) -> pd.Series:
     set_of_data_by_day = [
         group[1] for group in data_series.groupby(data_series.index.date)
@@ -218,7 +218,7 @@ def interpolate_data_during_day(
 
 
 def interpolate_for_a_single_day(
-    data_series_for_single_day: pd.Series, resample_freq="600S"
+    data_series_for_single_day: pd.Series, resample_freq="600s"
 ) -> pd.Series:
     if len(data_series_for_single_day) < 2:
         return data_series_for_single_day
@@ -246,7 +246,7 @@ def infer_frequency(df_or_ts: Union[pd.DataFrame, pd.Series]) -> Frequency:
         return infer_frequency_approx(df_or_ts)
     if inferred == "B":
         return BUSINESS_DAY_FREQ
-    if inferred == "H":
+    if inferred == "h":
         return HOURLY_FREQ
     raise Exception("Frequency of time series unknown")
 
