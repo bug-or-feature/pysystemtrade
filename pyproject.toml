@@ -20,7 +20,7 @@ license = {file = "LICENSE"}
 requires-python = ">=3.11"
 keywords = ["systematic trading", "interactive brokers"]
 dependencies = [
-    "pandas>=2.3,<3",
+    "pandas>=2.3,<4",
     "matplotlib>=3,<4",
     "PyYAML>=6,<7",
     "numpy>=1.24.0",
@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-parquet = ["pyarrow>=25,<26", "pymongo>4,<5"]
+parquet = ["pyarrow>=25,<30", "pymongo>4,<5"]
 arctic = ["arctic @ git+https://github.com/man-group/arctic.git", "pymongo==3.12.3"]
 flask = ["flask>=3,<4"]
 dev = ["pytest>=9,<10", "ruff>=0.16,<0.17", "coverage>=7,<8"]
